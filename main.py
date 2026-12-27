@@ -1,6 +1,13 @@
-def main():
-    print("Hello from shelfscope!")
+import subprocess
+import sys
 
+steps = [
+    ["extract.py"],
+    ["load.py"],
+    ["-m", "nbconvert", "--to", "notebook", "--execute", "--inplace", "visualization.ipynb"],]
 
-if __name__ == "__main__":
-    main()
+for step in steps:
+    print("Running:", " ".join(step))
+    subprocess.run([sys.executable, *step], check=True)
+
+print("Pipeline finished")
