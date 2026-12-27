@@ -100,7 +100,7 @@ ShelfScope covers the full path from scraping to analysis using Python, SQLite a
 
 **1. Clone the Repository**
 ```bash
-git clone https://github.com/sov6f/selfscope
+git clone https://github.com/sov6f/shelfscope
 cd shelfscope
 ```
 
