@@ -114,7 +114,7 @@ uv sync
 uv run main.py
 ```
 
-> *Note:** `main.py` runs the notebooks automatically. You can also open `transform.ipynb` and `visualization.ipynb` to run or inspect each step yourself.
+> **Note:** `main.py` runs the notebooks automatically. You can also open `transform.ipynb` and `visualization.ipynb` to run or inspect each step yourself.
 
 ## Limitations
 
